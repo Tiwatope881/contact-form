@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Contact Form</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <div class="container">
+    <h2>Student Contact Form</h2>
+
+    <form id="contact-form">
+
+      <!-- Full Name -->
+      <input 
+        type="text" 
+        name="name" 
+        placeholder="Full Name" 
+        required
+      >
+
+      <!-- Email -->
+      <input 
+        type="email" 
+        name="email" 
+        placeholder="Email Address" 
+        required
+      >
+
+      <!-- Age (10 and above) -->
+      <input 
+        type="number" 
+        id="age" 
+        name="age" 
+        placeholder="Age (10+)" 
+        min="10" 
+        required
+      >
+
+      <!-- Home Address -->
+      <input 
+        type="text" 
+        name="home_address" 
+        placeholder="Home Address" 
+        required
+      >
+
+      <!-- School Address -->
+      <input 
+        type="text" 
+        name="school_address" 
+        placeholder="School Address" 
+        required
+      >
+
+      <!-- Message -->
+      <textarea 
+        name="message" 
+        placeholder="Your Message" 
+        required
+      ></textarea>
+
+      <!-- Submit Button -->
+      <button type="submit">Submit</button>
+
+    </form>
+
+    <!-- Status Message -->
+    <p id="status"></p>
+  </div>
+
+  <!-- EmailJS Library -->
+  <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+
+  <!-- Your Script -->
+  <script src="script.js"></script>
+
+</body>
+</html>
